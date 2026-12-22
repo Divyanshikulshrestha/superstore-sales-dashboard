@@ -6,7 +6,7 @@
 **Tool:** Power BI Desktop (Power Query, DAX).
 
 ## Demo video
-([Watch the walkthrough](Superstore%20Dashboard%20Demo.mp4))
+[Watch the walkthrough]([https://drive.google.com/file/d/xxxxx/view?usp=sharing](https://drive.google.com/file/d/1EVnAo6j9q6Ta7cypvxcF0FIHb2h3avOh/view?usp=sharing))
 
 ## Dashboard pages
 
